@@ -10,7 +10,7 @@
   },
   "dependencies": {
     "@lottiefiles/dotlottie-react": "^0.17.5",
-    "archiver": "^7.0.1",
+    "archiver": "^8.0.0",
     "fuse.js": "^7.1.0",
     "jszip": "^3.10.1",
     "lucide-react": "^0.544.0",
